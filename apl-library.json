@@ -1,0 +1,20 @@
+{
+  "name": "pytempo",
+  "package": "pytempo",
+  "version": "1.0.0",
+  "title": "مكتبة pytempo للغة APL",
+  "description": "مكتبة pytempo للغة APL. كلمات عربية للغة APL تلف حزمة pytempo.",
+  "entry": "pytempo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytempo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytempo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytempo"
+}
